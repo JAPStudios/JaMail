@@ -35,19 +35,30 @@ AWS Imagine Grants are for qualifying U.S. 501(c)(3) nonprofits. This does not f
 
 Official program: https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/
 
-### 4. Internet Society cybersecurity funding — not currently a direct fit
+### 4. Google Cloud credits — startup credits exclude nonprofits
+
+Google for Startups Cloud Program advertises up to $350,000 in Cloud credits for qualifying startups, but its current eligibility page explicitly excludes nonprofits, government entities, agencies, consultancies, and other listed categories. Its larger Scale tiers also depend on verifiable Pre-Seed to Series A funding. This is not a fit for a nonprofit JaMail applicant or a plan that does not meet the startup programme's funding criteria.
+
+Official program and eligibility: https://cloud.google.com/startup
+Official FAQ: https://cloud.google.com/startup/faq
+
+Google's separate Free Trial advertises $300 in credit for eligible new Google Cloud customers for 90 days. It is temporary testing credit, not a development grant or sustainable hosting budget. The existence of an existing JaMail Cloud project does not establish that its billing account is eligible for a new-customer trial; verify eligibility and billing status in the console before relying on it.
+
+Official free trial: https://cloud.google.com/free
+
+### 5. Internet Society cybersecurity funding — not currently a direct fit
 
 The Common Good Cyber Fund is scheduled to open in 2027 but requires a qualifying 501(c)(3) or equivalent nonprofit focused on cybersecurity, an official organisational bank account, and evidence of cybersecurity infrastructure or services protecting high-risk communities. A general-purpose email competitor is not automatically eligible. This route should only be revisited if the applicant already meets the published legal criteria and JaMail has a distinct, evidence-backed cybersecurity service within the programme objectives.
 
 Official program: https://www.isocfoundation.org/grant-programme/common-good-cyber-fund/
 
-### 5. Connectivity grants — adjacent scope, not JaMail mailbox development
+### 6. Connectivity grants — adjacent scope, not JaMail mailbox development
 
 The Internet Society Foundation's Community-Centered Connectivity programme offered up to $50,000 for Catalyst and up to $200,000 for Scaling in its 2026 round, and accepted registered nonprofits or social enterprises for the Catalyst track. The round closed on 7 May 2026 and funded community connectivity deployments, not ordinary email product development. It is not an open application now and should not be represented as JaMail funding.
 
 Official program: https://www.isocfoundation.org/grant-programme/community-centered-connectivity/
 
-### 6. New York Global Entrepreneurs Program — not a JaMail grant
+### 7. New York Global Entrepreneurs Program — not a JaMail grant
 
 The current NYSTAR portal lists a December 17, 2026 deadline for NYGEP. The programme funds universities and affiliated nonprofits to operate Global Entrepreneurs in Residence programmes for eligible immigrant founders; it does not provide a direct product-development grant to JaMail. It is not a fit unless the actual applicant is an eligible university or affiliated nonprofit proposing that specific programme.
 
