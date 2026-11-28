@@ -71,6 +71,6 @@ Official source repository: https://github.com/stalwartlabs/stalwart
 
 ## Explicit deployment blockers in the current repository
 
-The current source is not a production mail server. The security review records an exposed OAuth credential in prior Git history, demonstration authentication and signing secrets, invalid SMTP/database settings, a duplicated Express server definition, a missing database module, an incorrect Wix site ID in the checked-in configuration, and a malformed Android namespace URL. The current import source now reads the Google client secret from `GOOGLE_CLIENT_SECRET`, but the historical credential still must be revoked in Google Cloud.
+The current source is not a production mail server. The security review records an exposed OAuth credential in prior Git history, demonstration authentication and signing secrets, invalid SMTP/database settings, a duplicated Express server definition, a missing database module, and a malformed Android namespace URL. The Wix site ID mismatch has been corrected in the repository configuration in the accompanying change; verify the corrected config with Wix before syncing or publishing. The current import source reads the Google client secret from `GOOGLE_CLIENT_SECRET`, but the historical credential still must be revoked in Google Cloud.
 
-Do not sync or publish the mismatched Wix configuration, connect real user mailboxes, or collect identity documents until these blockers have been addressed and tested.
+Do not connect real user mailboxes or collect identity documents until the remaining security and deployment blockers have been addressed and tested.
