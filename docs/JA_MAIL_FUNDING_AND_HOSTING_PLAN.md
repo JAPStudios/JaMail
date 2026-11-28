@@ -10,6 +10,38 @@ This plan does not assume that the phrase "not-for-profit" establishes a particu
 
 ## Funding assessment
 
+## Priority New York funding route: ConnectALL IDEA Grant
+
+Official programme page: https://broadband.ny.gov/innovations-digital-equity-access-grant
+Official RFA: https://broadband.ny.gov/system/files/documents/2026/11/2026-11-2_final_digital-equity-program-idea-grant_rfa.pdf
+Official RFA Q&A (updated November 18, 2026): https://broadband.ny.gov/system/files/documents/2026/11/2026-11-18-final-2nd-round-digital-equity-program-rfa-qa.pdf
+Application portal: https://apps.cio.ny.gov/apps/cfa/
+
+- Requests: $100,000–$250,000; total programme allocation up to $2 million.
+- Current programme page and Q&A confirm the application deadline is January 29, 2027, at 11:59 p.m. ET. The PDF RFA text contains an apparent year typo ("January 29, 2026") in its timeline, while its cover page and the live programme page say January 29, 2027; follow the current programme page and written Q&A.
+- Project period: 12–18 months.
+- Scope: new or adapted digital-inclusion tools, resources or services with measurable outcomes, community input, and potential to be reproduced or expanded. Relevant JaMail outcomes could include accessible digital communication, digital literacy, online privacy and cybersecurity, and access to essential public services. A generic commercial email product without a defined community digital-equity project is not enough.
+- Direct lead eligibility is restricted to qualifying New York nonprofits (including specified Charities Bureau-registered entities), not-for-profit entities, community anchor institutions, qualifying Tribal governments/entities, and partnerships of eligible entities. The lead must have at least three years of comparable or related experience serving New York residents.
+- A for-profit company is not eligible to be the lead applicant under the listed categories. However, the November 18, 2026 Q&A explicitly confirms that an eligible nonprofit, healthcare organisation or community anchor institution may engage a private company as a paid implementation partner. The company must be named in the proposal, with its selection, role, responsibilities, and allocated budget described. A third-party contractor may also be engaged for defined goods or services. This is a paid vendor/implementation arrangement, not fiscal sponsorship.
+- The lead applicant must demonstrate financial and operational capacity, identified financing, three years of audited financial statements or comparable acceptable documentation, and its latest Form 990 (with alternatives for certain public entities). It must generally provide at least a 10% cash match; a lower cash or in-kind match waiver may be requested, at ConnectALL's discretion.
+- Costs are reimbursed, not advanced. The lead pays eligible costs, then submits invoices and proof of payment at agreed milestones. The Q&A says approximately four milestones are generally expected and explicitly states that advance or partial upfront payments are not available. The lead must therefore have the working capital to pay the vendor before reimbursement.
+- Eligible costs include direct project personnel and third-party contracts directly related to the project. Indirect/overhead and non-project staff costs are not eligible. No project work or expenses should begin before the Incentive Proposal is executed. A $250 administration fee is due upon execution.
+
+### Recommended IDEA structure for JaMail
+
+The most realistic route is to identify an eligible New York nonprofit, healthcare provider, library, educational institution, public agency, or other community anchor institution with three years of comparable service and a defined community need. That organisation would be the lead applicant; JAPStudios, LLC could be named as the paid JaMail software implementation partner or third-party contractor, subject to the lead's procurement rules and ConnectALL's approval.
+
+The proposal should specify a bounded deliverable, such as an accessible, privacy-preserving unified communications and account-access service for a defined New York population, rather than promise unrestricted migration of every data type from every platform. A provider-by-provider import capability matrix, explicit user consent, limited OAuth scopes, clear data-retention rules, accessible alternatives to biometric checks, security testing, and a measurable pilot plan are necessary for a credible implementation.
+
+Before committing to the route, obtain a written agreement with the lead applicant covering the work package, price, deliverables, IP/licensing, support, data protection, milestones, procurement, payment timing, and what happens if reimbursement is delayed or denied. Confirm that the lead can finance the contractor invoices until ConnectALL reimburses the costs. The programme does not provide advance payments.
+
+### Other applicant-specific funding history checked
+
+- Gmail correspondence shows an Open Technology Fund application for JaMail (#19121) was marked "Dismissed" on May 14, 2025. The email links to the determination, but the determination's reason was not available in the mailbox content reviewed. Do not treat OTF as a current or likely source without reading that determination and confirming current eligibility.
+- NSF America's Seed Fund staff replied on October 21, 2026 that SBIR/STTR funding is exclusively for technical R&D and targets new, technically innovative, high-risk products or services. It does not fund ordinary startup activities. Consider only a distinct, defensible technical research work package that passes the NSF Project Suitability Assessment; routine implementation of an email application is not enough.
+- Greene County Economic Development described a MULTI microenterprise grant in October 2026 as supporting businesses with five or fewer employees and eligible technology costs, with recent awards of $5,000–$35,000. That round was closing and a new round was only expected in early winter. This is a conditional lead only if the applicant business meets the programme's geographic and other requirements; no current open round was verified. The same email described loan programmes, which are excluded from this plan.
+
+
 No currently verified unrestricted cash grant has been established as directly available to JaMail on the information reviewed. The strongest paths depend on the legal applicant and on a narrower, measurable project scope.
 
 ### 1. New York State R&D matching grant — conditional
