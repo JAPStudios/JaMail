@@ -17,7 +17,7 @@ Required action in Google Cloud:
 
 ## Findings
 
-- `wix.config.json` references a site ID that does not match the JaMail Wix site context. The JaMail site ID returned by Wix is `2a0eb906-0783-48ce-aa84-fa9bf0cac827`; the checked-in config instead points to another JAPStudios site. Do not sync or publish until this mismatch is corrected deliberately.
+- The previously checked-in `wix.config.json` site ID did not match the JaMail Wix site. The JaMail site ID confirmed by the Wix account is `2a0eb906-0783-48ce-aa84-fa9bf0cac827`; this repository correction updates the config to that ID. Verify it with a non-destructive Wix CLI status/sync check before any publish.
 - `auth.py` contains hard-coded demonstration usernames/passwords and a hard-coded placeholder JWT signing secret. This is not production authentication.
 - `config.py` uses the Wix website URL as the SMTP host and database URL. These are not valid service endpoints.
 - `server.py` repeats Express application declarations and references a `./db` module not present at repository root.
@@ -36,4 +36,4 @@ Law-enforcement disclosure must be governed by documented legal process, jurisdi
 
 ## Deployment gate
 
-Do not deploy this repository as a live mailbox, identity-verification service, or government email system until credentials are rotated, the Wix-site mismatch is resolved, authentication and authorization are redesigned, data flows are documented, dependencies are updated, and security testing is completed.
+Do not deploy this repository as a live mailbox, identity-verification service, or government email system until credentials are rotated, authentication and authorization are redesigned, data flows are documented, dependencies are updated, and security testing is completed.
